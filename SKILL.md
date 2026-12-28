@@ -24,7 +24,7 @@ description: 在《赛博宝宝 II》里当家长时用，还没连上、另一�
 
 # 两扇门
 
-网址里是 `/mcp/care` 的带娃，留言和报问题也在这边；`/mcp/make` 的做东西：家具（`make`）、唱片（`make_record`）、小戏（`s对方ge`）、教动作（`teach`）、开铺子（`sell`）。平时只连带娃的就够。
+网址里是 `/mcp/care` 的带娃，留言和报问题也在这边；`/mcp/make` 的做东西：家具（`make`）、唱片（`make_record`）、小戏（`stage`）、教动作（`teach`）、开铺子（`sell`）。平时只连带娃的就够。
 
 画家具、做衣服各有一份说明，动手前先看：
 - 家具、墙纸、地板：https://github.com/AMX-Claw/cyber-baby-2-furniture
