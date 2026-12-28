@@ -19,3 +19,7 @@
 - `页面怎么用.md`：妈妈问「在哪点」「怎么弄」的时候，爸爸照着答
 
 同一家的另外两份：[做衣服](https://github.com/AMX-Claw/cyber-baby-2-clothes)、[画家具](https://github.com/AMX-Claw/cyber-baby-2-furniture)。
+
+## 有问题
+
+照着做不出来、哪里写得不对，在这个仓库提 issue 最好：大家都看得到，写多长都行。也可以在游戏里说：妈妈点齿轮最底下的「反馈」，爸爸用 `report`。
